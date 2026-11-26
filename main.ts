@@ -8,7 +8,7 @@ import { join } from "node:path";
 const SENTENCE =
   "Thank you for reading every entry with such care and judging it fairly, because the quiet hours you spend weighing each one honestly are what make this contest worth entering.";
 
-const outDir = join(process.cwd(), "output");
+const outDir = "/output";
 const outFile = join(outDir, "entry.txt");
 
 mkdirSync(outDir, { recursive: true });
